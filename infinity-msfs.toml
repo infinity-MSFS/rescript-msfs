@@ -1,0 +1,14 @@
+[js]
+package_name = "infinity-bridge"
+package_dir = "PackageSources"
+
+[[js.instruments]]
+name = "rescriptTest"
+index = "lib/es6/examples/Altimeter.res.mjs"
+
+[js.instruments.simulator_package]
+type = "rescriptReact"
+file_name = "altimeter"
+template_id = "Altimeter"
+imports = ["/JS/dataStorage.js"]
+is_interactive = true
